@@ -9,7 +9,7 @@ A subset of **The Free Music Archive (FMA)** dataset, containing only rock, folk
 
 ## Planned Methods
 
-First, build a feature-engineering baseline, extracting audio features and summarizing each over time (mean and variance), and fitting logistic regression, random forest, and gradient-boosted models. Permutation importance and SHAP will show which features drive predictions.
+First, build a feature-engineering baseline, extracting audio features and summarizing each over time (mean and standard deviation), and fitting logistic regression, random forest, and gradient-boosted models. Permutation importance and SHAP will show which features drive predictions.
 
 We will then fine-tune a pretrained audio model from Hugging Face (e.g., the Audio Spectrogram Transformer) and compare it with the feature-based classifiers.
 
