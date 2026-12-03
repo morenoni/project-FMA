@@ -6,3 +6,6 @@ Data_Cleaning/fma_metadata/
 .DS_Store
 .ipynb_checkpoints/
 __pycache__/
+
+# Cached audio for the deep learning notebook (built locally, too large for GitHub)
+Deep_Learning/DL_waveforms.npy
