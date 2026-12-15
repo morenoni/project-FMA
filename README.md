@@ -7,13 +7,20 @@ Music genre classification (Rock, Folk, Pop, Electronic) on the Free Music Archi
 ```
 project-FMA/
 ├── Data_Cleaning/
-│   ├── cleaning.ipynb          # Builds the cleaned track list from the FMA metadata
+│   ├── cleaning.ipynb            # Builds the cleaned track list from the FMA metadata
 │   ├── cleaned_data/
-│   │   └── tracks_clean.csv    # 3,998 tracks: track_id, genre, split, audio_path
-│   ├── fma_small/              # NOT in repo: audio files (download below)
-│   └── fma_metadata/           # NOT in repo: metadata CSVs (download below)
-├── Feature_Engineering/        # Hand-crafted audio features + classical models
-├── Deep_Learning/              # Pretrained audio model fine-tuning
+│   │   └── tracks_clean.csv      # 3,998 tracks: track_id, genre, split, audio_path
+│   ├── fma_small/                # NOT in repo: audio files (download below)
+│   └── fma_metadata/             # NOT in repo: metadata CSVs (download below)
+├── Feature_Engineering/
+│   ├── FE_Songs.ipynb            # Extracts the 35 Librosa features for each track
+│   ├── FE_songs.csv              # Extracted features for the 3,998 tracks
+│   ├── FE_models.ipynb           # Tunes and tests logistic regression, Random Forest, XGBoost
+│   └── FE_models_FI.ipynb        # Same models + permutation importance and SHAP
+├── Deep_Learning/
+│   ├── DL_models.ipynb           # First draft of the AST transfer learning (not run on a GPU)
+│   ├── DL_models_F.ipynb         # Earlier GPU run of the two-stage AST training
+│   └── DL_models_F2.ipynb        # Final GPU run (results reported in the paper)
 └── Deliverables/
     └── project_proposal.md
 ```
